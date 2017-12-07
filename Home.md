@@ -4,3 +4,4 @@ use NuSVC,accuracy is 89.85%<br>
 use SGDClassifier accuracy is 100% <br>
 use gradient boost classifier accuracy is 99.98% <br>
 use perceptron classifier accuracy is 100%<br>
+use passive classifier accuracy is 100%<br>
