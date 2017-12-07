@@ -12,3 +12,4 @@ use kNN classifier accuracy is 99.97% <br>
 use linear Discriminant Analysis accuracy 99.27%<br>
 use QuadraticDiscriminantAnalysis accuracy is 100% <br>
 use Ridge classifier accuracy is 99.69%<br>
+us MLP accuracy is 100%<br>
