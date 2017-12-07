@@ -6,3 +6,4 @@ use gradient boost classifier accuracy is 99.98% <br>
 use perceptron classifier accuracy is 100%<br>
 use passive classifier accuracy is 100%<br>
 use BernoulliNB classifier accuracy is 100% <br>
+use GaussianNB classifier accuracy is 100% <br>
